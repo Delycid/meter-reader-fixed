@@ -19,7 +19,7 @@ jobs:
       - name: Unpack project
         run: |
           unzip -o meter-reader1-fixed.zip -d extracted
-          cp -a extracted/. .
+          rsync -a --exclude='.github/workflows/build_apk.yml' extracted/ ./
           rm -rf extracted
           rm -f meter-reader1-fixed.zip
 
