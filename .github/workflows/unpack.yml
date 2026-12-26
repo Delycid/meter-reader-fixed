@@ -1,6 +1,7 @@
 name: Unpack project ZIP
 
 on:
+  workflow_dispatch:
   push:
     paths:
       - "meter-reader1-fixed.zip"
